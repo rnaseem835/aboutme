@@ -2,7 +2,7 @@ Rana Naseem Akhter – Portfolio
 
 Personal portfolio website of Rana Naseem Akhter, a BBA student at Sukkur IBA University, graphic designer, Millennium Fellow (Class of 2026) and Aspire University Leader.
 
-Live site: https://yourusername.github.io
+Live site: (https://rnaseem835.github.io/aboutme/)
 
 About the site
 
